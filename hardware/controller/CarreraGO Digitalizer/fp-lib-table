@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "CarreraGO")(type "KiCad")(uri "${KIPRJMOD}/CarreraGO.pretty")(options "")(descr "CarreraGO Digitalizer"))
+)

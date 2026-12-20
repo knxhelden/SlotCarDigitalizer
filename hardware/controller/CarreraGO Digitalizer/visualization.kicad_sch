@@ -2266,7 +2266,7 @@
 				)
 			)
 		)
-		(property "Footprint" "KNX_Helden:LCD1602_I2C"
+		(property "Footprint" "CarreraGO:LCD1602_I2C"
 			(at 35.56 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -2589,7 +2589,7 @@
 				)
 			)
 		)
-		(property "Footprint" "KNX_Helden:Level Shifter (4-channel)"
+		(property "Footprint" "CarreraGO:Level_Shifter_4ch"
 			(at 68.58 85.09 0)
 			(hide yes)
 			(show_name no)

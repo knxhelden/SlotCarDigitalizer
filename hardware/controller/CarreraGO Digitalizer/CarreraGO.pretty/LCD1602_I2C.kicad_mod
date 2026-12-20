@@ -1,0 +1,195 @@
+(footprint "LCD1602_I2C"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 40.5 15.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "647f2c6c-99a5-4514-b517-9666dd76893a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "LCD1602_I2C"
+		(at 40.5 17 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "63e0326c-f1e3-4d2b-919a-4518fae614eb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e7a93a62-b021-4cc7-97a6-3f1689fc25ed")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a6282a89-4f54-40de-bdf4-fb17a02b6a14")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start 0.5 0.5)
+		(end 80.5 36.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "1e19f699-4bfc-4cab-a8db-9f7dfbdc6f0a")
+	)
+	(fp_text user "GND"
+		(at 4.31 15.74 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "af4bbb2c-8f41-41b9-956b-234ca889d588")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "VDD"
+		(at 4.31 18.28 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "aed582db-db26-4371-9284-73c3dcc76a75")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "SDA"
+		(at 4.31 20.82 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "43562637-1f74-4bec-ac29-b4be8654f440")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "SCL"
+		(at 4.31 23.36 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "b0c8a16b-6c79-4244-866e-7cc5658079d2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 40.5 18.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "cf908aa5-4adf-4679-b69c-1d22ffd46b58")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 3 3)
+		(size 4 4)
+		(drill 2.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "204d20c2-fd3c-4962-9d5e-87d4aa35d5eb")
+	)
+	(pad "" np_thru_hole circle
+		(at 3 34)
+		(size 4 4)
+		(drill 2.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "5592fefe-2ccc-4ca0-a5d2-ded5bab0639d")
+	)
+	(pad "" np_thru_hole circle
+		(at 77.97 3.04)
+		(size 4 4)
+		(drill 2.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "201ea30a-e62d-496c-a4a6-62aac9153bcf")
+	)
+	(pad "" np_thru_hole circle
+		(at 78 34)
+		(size 4 4)
+		(drill 2.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "8aa933f6-f09c-4992-8a85-157d1d3589b5")
+	)
+	(pad "1" thru_hole circle
+		(at 2.5 15.77)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "51203bf1-f9a2-447c-9561-cc75ac43c572")
+	)
+	(pad "2" thru_hole circle
+		(at 2.5 18.31)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c3bffd46-7047-4eac-b7b9-9fd8e2b4291b")
+	)
+	(pad "3" thru_hole circle
+		(at 2.5 20.85)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9c237777-88c4-43c0-9004-22385aafd17b")
+	)
+	(pad "4" thru_hole circle
+		(at 2.5 23.39)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6a7ebd03-142e-48f9-a4cf-6c54f3d36dd1")
+	)
+	(embedded_fonts no)
+)

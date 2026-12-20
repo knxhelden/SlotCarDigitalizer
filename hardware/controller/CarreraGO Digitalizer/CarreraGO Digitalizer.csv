@@ -9,7 +9,6 @@
 "J1","1","5V DC / 2A","","","","Connector_BarrelJack:BarrelJack_Horizontal",""
 "J3","1","TCRT5000 Connector (right)","","","","Connector_PinHeader_1.00mm:PinHeader_1x04_P1.00mm_Vertical",""
 "J4","1","TCRT5000 Connector (left)","","","","Connector_PinHeader_1.00mm:PinHeader_1x04_P1.00mm_Vertical",""
-"J7","1","Power Switch","","","","TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal",""
 "Q1,Q4","2","BC327","","","","Package_TO_SOT_THT:TO-92_Inline","http://www.onsemi.com/pub_link/Collateral/BC327-D.PDF"
 "Q2,Q3,Q5,Q6,Q7,Q8,Q9,Q10,Q11,Q12","10","BC337","","","","Package_TO_SOT_THT:TO-92_Inline","https://diotec.com/tl_files/diotec/files/pdf/datasheets/bc337.pdf"
 "R1,R12,R14,R16,R18,R20,R41,R43,R55,R57,R59,R61,R62,R63","14","1k","","","","Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",""
