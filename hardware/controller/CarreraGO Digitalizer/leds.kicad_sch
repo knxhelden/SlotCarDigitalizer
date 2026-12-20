@@ -4256,7 +4256,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92"
 			(at 63.5 103.505 0)
 			(hide yes)
 			(show_name no)
@@ -4366,7 +4366,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92"
 			(at 232.41 71.755 0)
 			(hide yes)
 			(show_name no)
@@ -4952,7 +4952,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92"
 			(at 245.11 116.205 0)
 			(hide yes)
 			(show_name no)
@@ -5950,7 +5950,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92"
 			(at 196.85 71.755 0)
 			(hide yes)
 			(show_name no)
@@ -6710,7 +6710,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92"
 			(at 196.85 34.925 0)
 			(hide yes)
 			(show_name no)
@@ -7061,7 +7061,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92"
 			(at 267.97 34.925 0)
 			(hide yes)
 			(show_name no)
@@ -7406,7 +7406,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92"
 			(at 196.85 116.205 0)
 			(hide yes)
 			(show_name no)
@@ -7516,7 +7516,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92"
 			(at 232.41 34.925 0)
 			(hide yes)
 			(show_name no)
@@ -8280,7 +8280,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92"
 			(at 63.5 36.195 0)
 			(hide yes)
 			(show_name no)
@@ -9603,7 +9603,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92"
 			(at 41.91 55.245 0)
 			(hide yes)
 			(show_name no)
@@ -9792,7 +9792,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92"
 			(at 41.91 122.555 0)
 			(hide yes)
 			(show_name no)

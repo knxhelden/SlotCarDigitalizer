@@ -1,0 +1,39 @@
+{
+  "board": "D:\\Git\\carreragodigitalizer\\hardware\\controller\\CarreraGO Digitalizer\\CarreraGO Digitalizer.kicad_pcb",
+  "timestamp": "2026-12-20T13:03:10",
+  "total_violations": 1,
+  "violation_counts": {
+    "net_conflict": 1
+  },
+  "severity_counts": {
+    "error": 0,
+    "warning": 1,
+    "info": 0
+  },
+  "category_counts": {
+    "schematic_parity": 1
+  },
+  "violations": [
+    {
+      "type": "net_conflict",
+      "severity": "warning",
+      "category": "schematic_parity",
+      "message": "Kein Pad f\u00fcr Pin MP im Schaltplan gefunden.",
+      "location": {
+        "x": 217.266,
+        "y": 113.8505,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Footprint J1",
+          "uuid": "de4eff74-368b-46b4-aaf2-63c04adcfdc7",
+          "pos": {
+            "x": 217.266,
+            "y": 113.8505
+          }
+        }
+      ]
+    }
+  ]
+}
